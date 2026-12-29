@@ -7,6 +7,8 @@ description: Write clean and maintainable tests. Use it when you have to write o
 
 These guidelines help you write clean and maintainable tests in TypeScript that are self-contained and easy to read. Use it when you have to write or review tests in TypeScript, with any testing framework.
 
+For specific Vitest guidelines, see [Vitest Guidelines](references/vitest-guidelines.md)
+
 ## 1. Embrace accidental duplication
 
 Accidental duplication is when you have two pieces of code that look similar but are actually doing different things. Don't make a premature abstraction.
