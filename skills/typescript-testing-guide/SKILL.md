@@ -106,3 +106,19 @@ it("returns the user's settings", async () => {
   expect(response.status).toBe(200);
 });
 ```
+
+## 3. Use RegEx for Flexible Assertions
+
+Regular expressions allow more flexibility in the expected output.
+
+```ts
+// ❌ Bad — Fails if the output changes slightly.
+expect(password).toHaveAccessibleDescription(
+  "Password must be at least 8 characters long and contain at least one uppercase letter, one lowercase letter, and one number.",
+);
+
+// ✅ Good — Allows for variations in the output while still ensuring the test passes.
+expect(password).toHaveAccessibleDescription(
+  /^(?=.*\b8 characters\b)(?=.*\buppercase\b)(?=.*\blowercase\b)(?=.*\bnumber\b)/is,
+);
+```
