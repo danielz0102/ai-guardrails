@@ -1,5 +1,5 @@
 ---
-name: ts-testing-guide
+name: typescript-testing-guide
 description: Write clean and maintainable tests. Use it when you have to write or review tests in TypeScript, with any testing framework.
 ---
 
